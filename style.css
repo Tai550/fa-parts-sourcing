@@ -1,0 +1,216 @@
+:root {
+  --accent: #1f5fa8;
+  --accent-dark: #174a85;
+  --text: #222;
+  --muted: #666;
+  --border: #d9d9d9;
+  --bg: #f5f6f7;
+  --card-bg: #fff;
+  --notice-bg: #fdf6e0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.7;
+}
+
+.inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 3px solid var(--accent);
+  padding: 24px 0 16px;
+}
+
+.site-header h1 {
+  margin: 0 0 6px;
+  font-size: 1.6rem;
+}
+
+.tagline { margin: 0; color: var(--muted); }
+
+.notice-bar {
+  background: var(--notice-bg);
+  border-bottom: 1px solid #e5d9a8;
+  padding: 12px 0;
+  font-size: 0.92rem;
+}
+
+main section {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: 1.25rem;
+  border-left: 5px solid var(--accent);
+  padding-left: 10px;
+  margin: 0 0 12px;
+}
+
+.small { font-size: 0.85rem; color: var(--muted); }
+
+/* 仕組みの流れ */
+.flow {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 8px;
+  padding: 0;
+  margin: 16px 0;
+}
+
+.flow li {
+  background: #eef4fb;
+  border: 1px solid #c8d9ec;
+  border-radius: 8px;
+  padding: 12px;
+  flex: 1 1 140px;
+}
+
+.flow li.flow-arrow {
+  background: none;
+  border: none;
+  flex: 0 0 auto;
+  align-self: center;
+  font-size: 1.2rem;
+  color: var(--accent);
+  padding: 0;
+}
+
+.flow-num {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  width: 1.5em;
+  height: 1.5em;
+  line-height: 1.5em;
+  text-align: center;
+  border-radius: 50%;
+  font-weight: bold;
+  margin-right: 6px;
+}
+
+.flow-title { font-weight: bold; }
+.flow-desc { display: block; font-size: 0.88rem; margin-top: 6px; }
+
+/* 商品一覧 */
+.search-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 16px;
+}
+
+.search-row input[type="search"] {
+  flex: 1 1 240px;
+  padding: 9px 12px;
+  font-size: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #fff;
+}
+
+.card .model {
+  font-size: 1.1rem;
+  font-weight: bold;
+  word-break: break-all;
+}
+
+.card .maker { color: var(--muted); font-size: 0.9rem; }
+.card .item-name { font-size: 0.95rem; }
+
+.card .price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--accent-dark);
+}
+
+.card .price .tax { font-size: 0.78rem; font-weight: normal; color: var(--muted); }
+
+.status {
+  display: inline-block;
+  background: #e8f3e8;
+  border: 1px solid #a9cfa9;
+  color: #256b25;
+  font-size: 0.8rem;
+  font-weight: bold;
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+.card .stock-note { font-size: 0.8rem; color: var(--muted); }
+
+.btn-order {
+  margin-top: auto;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-order:hover { background: var(--accent-dark); }
+
+/* リクエストへの導線 */
+.btn-primary {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 11px 22px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary:hover { background: var(--accent-dark); }
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  background: #fff;
+  padding: 16px 0 28px;
+  margin-top: 24px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .site-header h1 { font-size: 1.3rem; }
+  main section { padding: 16px; }
+  .flow { flex-direction: column; }
+  .flow li.flow-arrow { transform: rotate(90deg); }
+}

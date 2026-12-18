@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FA部品 お探しリクエスト｜中古FA部品の在庫確認・お探しリクエスト</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <h1>FA部品 お探しリクエスト</h1>
+    <p class="tagline">中古FA部品の在庫確認・お探しリクエストを受け付けるサイトです。探している型番をお知らせいただければ、在庫を確認して回答します。</p>
+  </div>
+</header>
+
+<div class="notice-bar">
+  <div class="inner">
+    <strong>このサイトについて：</strong>
+    在庫を持たず、リクエストを受けてから在庫を探して確認する方式です。
+    掲載している型番は「在庫確認を受け付けています」という位置づけで、在庫があることを示すものではありません。
+  </div>
+</div>
+
+<main class="inner">
+
+  <section id="how">
+    <h2>このサイトの仕組み</h2>
+    <p>
+      このサイトでは商品をその場で販売していません。「この型番を探していますか？」という形でリクエストを受け付け、
+      在庫を確認してから回答します。在庫が見つかった場合に限り、販売の相談に進みます。
+    </p>
+    <ol class="flow">
+      <li>
+        <span class="flow-num">1</span>
+        <span class="flow-title">リクエスト</span>
+        <span class="flow-desc">探している型番・数量・希望価格をフォームから送ります。</span>
+      </li>
+      <li class="flow-arrow" aria-hidden="true">→</li>
+      <li>
+        <span class="flow-num">2</span>
+        <span class="flow-title">在庫を探して確認</span>
+        <span class="flow-desc">仕入れ先・委託元に、その型番の在庫と状態を確認します。</span>
+      </li>
+      <li class="flow-arrow" aria-hidden="true">→</li>
+      <li>
+        <span class="flow-num">3</span>
+        <span class="flow-title">回答</span>
+        <span class="flow-desc">在庫の有無、状態、価格をお知らせします。見つからなかった場合もその旨を回答します。</span>
+      </li>
+      <li class="flow-arrow" aria-hidden="true">→</li>
+      <li>
+        <span class="flow-num">4</span>
+        <span class="flow-title">販売の相談</span>
+        <span class="flow-desc">在庫があった場合に限り、購入するかどうかを相談のうえ決めます。</span>
+      </li>
+    </ol>
+    <p class="small">
+      ※ リクエストは在庫の確保をお約束するものではありません。
+    </p>
+  </section>
+
+  <section id="products">
+    <h2>お探しリクエストを受け付けている型番</h2>
+    <p>
+      下記の型番について、在庫確認のリクエストを受け付けています。
+      表示価格は、2026年12月18日に収集した国内中古販売店の販売価格をもとにした相場の参考です（税込）。
+      在庫の有無と実際の価格は、確認のうえ回答します。
+    </p>
+    <div class="search-row">
+      <label for="search">型番・メーカー・品目で絞り込み</label>
+      <input type="search" id="search" placeholder="例：MR-J4 / キーエンス / タッチパネル" autocomplete="off">
+      <span id="result-count" class="small"></span>
+    </div>
+    <div id="product-grid" class="grid"></div>
+    <p id="no-results" class="small" hidden>条件に合う型番がありません。</p>
+  </section>
+
+  <section id="order">
+    <h2>在庫確認・お探しリクエスト</h2>
+    <p>
+      リクエストはGoogleフォームで受け付けています。下のボタンからフォームを開き、探している型番・数量・希望価格・連絡先をご記入ください。
+      商品カードのボタンからも同じフォームへ進めます。
+    </p>
+    <p>
+      <a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScdNTz13G0jNvjX9Z991T61-ige5meaj-dsQjXiwvkobkLpyg/viewform" target="_blank" rel="noopener">在庫確認をリクエストする</a>
+    </p>
+    <p class="small">
+      フォームでは、型番はご自身でご記入ください。内容を確認のうえ、在庫の有無・状態・価格を回答します。
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>FA部品 お探しリクエスト ― 中古FA部品の在庫確認・お探しリクエストを受け付けています。</p>
+    <p class="small">型番と価格の出どころ：2026年12月18日に収集した国内中古FA機器販売店の公開価格（相場データ初回収集分）。</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
